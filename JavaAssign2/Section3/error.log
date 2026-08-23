@@ -1,0 +1,6 @@
+Aug 23, 2026 1:49:41 PM Q9 main
+SEVERE: An InvalidAgeException was caught
+InvalidAgeException: User age is 17. Minimum required age is 18.
+	at Q9.validateAge(Q9.java:22)
+	at Q9.main(Q9.java:49)
+
